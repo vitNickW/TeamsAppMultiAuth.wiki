@@ -1,7 +1,7 @@
 # Problem
 When using multiple user accounts to login into a custom Teams application, Teams will end up displaying a blank white screen.
 
-#Goal
+# Goal
 In the end, the goal is to be able to [Authorize] access to the application but allowing the user to switch logins in Teams and return the appropriate settings for that login.
 
 # Hypothesis
