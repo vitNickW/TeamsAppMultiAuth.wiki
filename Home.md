@@ -9,3 +9,11 @@ We believe that the problem stems from the [Authorize] attribute using the defau
 
 ## Background
 It is our understanding that a custom Teams App requires client-side authentication. We are currently setup to use Microsoft’s Silent Authentication (but we have a similar problem with SSO) to accomplish this. When using more than one login (e.g., a regular login, admin login, test account [different Tenant], etc.) to authenticate in the app, the authentication appears to occasionally fail resulting in a blank white screen. Placing Teams in debug mode shows the following cors-related error: “Refused to display 'https://login.microsoftonline.com/' in a frame because it set 'X-Frame-Options' to 'deny'. In the past (as early as 2 months ago), we could work around this issue by disconnecting the current Work and School settings in Windows, but that no longer works.
+
+## Steps for Duplicating
+1. Setup the application
+1. Close Teams
+1. Clear your Teams cache
+1. Disconnect your Work and School connections in Windows
+1. Login into Teams
+1. When you encounter _Stay signed in to all your apps_ either _turn on or off_ the **Allow my organization to manage my device** and click **OK** DO NOT click "No, sign in to this app only"
