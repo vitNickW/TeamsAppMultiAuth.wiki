@@ -16,4 +16,6 @@ It is our understanding that a custom Teams App requires client-side authenticat
 1. Clear your Teams cache
 1. Disconnect your Work and School connections in Windows
 1. Login into Teams
-1. When you encounter _Stay signed in to all your apps_ either **turn on or off** the **Allow my organization to manage my device** and click **OK** DO NOT click "No, sign in to this app only"
+1. When you encounter _Stay signed in to all your apps_ 
+> 1. either **turn on or off** the **Allow my organization to manage my device** 
+> 1. click **OK**. DO NOT CLICK "No, sign in to this app only"
